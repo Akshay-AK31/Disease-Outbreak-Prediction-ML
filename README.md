@@ -1,142 +1,98 @@
-# Disease Outbreak Prediction using Machine Learning
+# Multi-Disease Prediction System Using Machine Learning
 
-This repository contains code and documentation for predicting disease outbreaks using machine learning techniques. By leveraging historical data, environmental factors, and socio-economic indicators, the project aims to develop predictive models to identify the likelihood and intensity of disease outbreaks in specific regions.
+A machine learning-based web application that predicts the likelihood of three diseases — Diabetes, Heart Disease, and Parkinson's Disease — using patient input data.
+
+The application is developed using Python and Streamlit, with trained machine learning models loaded for making predictions.
 
 ## Features
 
-- **Data Preprocessing**: Handle missing values, normalize data, and engineer features relevant to disease outbreaks.
-- **Exploratory Data Analysis (EDA)**: Visualize trends, correlations, and spatial distributions.
-- **Machine Learning Models**: Implement various models including Random Forest, Gradient Boosting, Neural Networks, and more.
-- **Evaluation Metrics**: Assess model performance using metrics like accuracy, precision, recall, F1-score, and AUC-ROC.
-- **Prediction Visualization**: Display predictions on maps and charts for intuitive understanding.
+- **Diabetes Prediction:** Predicts diabetes risk based on user-provided health parameters.
+- **Heart Disease Prediction:** Estimates heart disease risk using relevant patient data.
+- **Parkinson's Disease Prediction:** Uses voice measurement features to estimate Parkinson's disease risk.
+- **Interactive Web Interface:** User-friendly interface developed with Streamlit.
+- **Model Evaluation:** Includes a separate page for evaluating trained models.
+- **Model Persistence:** Loads saved models and preprocessing scalers using Joblib.
 
-## Table of Contents
+## Technologies Used
 
-- [Getting Started](#getting-started)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Dataset](#dataset)
-- [Models](#models)
-- [Results](#results)
-- [Contributing](#contributing)
-- [Contact Information](#contact-information)
+- Python
+- Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+- Streamlit
+- Joblib
+- Matplotlib
+- Seaborn
 
-## Getting Started
+## Project Structure
 
-Follow the instructions below to set up the project and run the models on your system.
+Disease-Outbreak-Prediction-ML/
+│
+├── app.py
+├── train.py
+├── evaluate.py
+├── predict.py
+├── preprocess.py
+├── Requirements.txt
+├── README.md
+├── data/
+├── Datasets/
+├── diabetes/
+├── heart/
+├── Parkinsons/
+├── Images/
+├── Model/
+└── Saved_Models/
 
-### Prerequisites
+## Installation and Setup
 
-- Python 3.8+
-- pip package manager
+### 1. Clone the repository
 
-### Installation
+git clone https://github.com/Akshay-AK31/Disease-Outbreak-Prediction-ML.git
+cd Disease-Outbreak-Prediction-ML
 
-1. Clone the repository:
+### 2. Create a virtual environment
 
-   ```bash
-   git clone https://github.com/your-username/disease-outbreak-prediction.git
-   cd disease-outbreak-prediction
-   ```
+python -m venv venv
 
-2. Create a virtual environment:
+### 3. Activate the environment
 
-   ```bash
-   python -m venv env
-   source env/bin/activate   # On Windows: env\Scripts\activate
-   ```
+**Windows:**
+venv\Scripts\activate
 
-3. Install the required dependencies:
+**Linux / macOS:**
+source venv/bin/activate
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 4. Install dependencies
 
-## Usage
+pip install -r Requirements.txt
 
-1. Prepare your dataset by placing it in the `data/` directory. Ensure it matches the expected format.
-2. Run the preprocessing script:
+## Run the Application
 
-   ```bash
-   python preprocess.py
-   ```
+Start the Streamlit application using:
 
-3. Train the machine learning models:
+streamlit run app.py
 
-   ```bash
-   python train.py
-   ```
+Open the local URL displayed in the terminal to access the application.
 
-4. Evaluate the models and visualize results:
+## Model Training and Evaluation
 
-   ```bash
-   python evaluate.py
-   ```
+The project includes separate scripts for model training, preprocessing, and evaluation.
 
-5. Generate predictions for new data:
+python train.py
 
-   ```bash
-   python predict.py --input new_data.csv
-   ```
+python evaluate.py
 
-## Dataset
+Refer to the application and individual scripts for the supported workflows.
 
-Supported datasets:
+## Disclaimer
 
-- **Heart Disease**: [Heart Disease Dataset on Kaggle](https://www.kaggle.com/ronitf/heart-disease-uci)
-- **Diabetes**: [Diabetes Dataset on Kaggle](https://www.kaggle.com/datasets/mathchi/diabetes-data-set)
-- **Parkinson's Disease**: [Parkinson's Dataset on Kaggle](https://www.kaggle.com/datasets/nidaguler/parkinsons-data)
+This project is developed for educational and academic purposes. Predictions are not a substitute for professional medical diagnosis or advice.
 
-## Models
+## Author
 
-This project supports various machine learning models, including but not limited to:
+**Akshay Kotte**
 
-- Decision Trees
-- Random Forest
-- Gradient Boosting (e.g., XGBoost, LightGBM)
-- Neural Networks
-- Support Vector Machines (SVM)
-
-Hyperparameter tuning and model optimization are included to enhance accuracy.
-
-## Results
-
-Evaluation metrics used to assess model performance:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- AUC-ROC
-
-Visualization tools display spatial and temporal predictions for better interpretation.
-
-## Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the repository.
-2. Create a new branch:
-
-   ```bash
-   git checkout -b feature-name
-   ```
-
-3. Make your changes and commit:
-
-   ```bash
-   git commit -m "Description of changes"
-   ```
-
-4. Push to the branch:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-5. Create a pull request.
-
-## Contact Information
-
-For questions, feedback, or contributions, please contact Janani at jananiviswa05@gmail.com.
+- GitHub: https://github.com/Akshay-AK31
+- LinkedIn: https://www.linkedin.com/in/kotte-akshay-9634a3256/
